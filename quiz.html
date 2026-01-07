@@ -1,0 +1,25 @@
+<html>
+<body>
+
+<h2>Quiz</h2>
+
+<p>What is the short form of 'Web Application Development'?</p>
+
+<input id="ans" type="text">
+<button onclick="check()">Submit</button>
+
+<script>
+function check() {
+  var a = document.getElementById("ans").value;
+
+  if(a == "WAD") {
+    document.write("Correct!");
+  } else {
+    document.write("Incorrect. Answer is WAD.");
+  }
+}
+</script>
+
+</body>
+</html>
+

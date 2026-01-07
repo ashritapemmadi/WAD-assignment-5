@@ -1,0 +1,40 @@
+<html>
+<body>
+
+<h2>Calculator</h2>
+
+<input id="num1">
+<select id="op">
+  <option value="+">+</option>
+  <option value="-">-</option>
+  <option value="*">*</option>
+  <option value="/">/</option>
+</select>
+<input id="num2">
+
+<button onclick="calc()">Calculate</button>
+
+<p id="res"></p>
+
+<script>
+function calc() {
+  var n1 = parseFloat(document.getElementById("num1").value);
+  var n2 = parseFloat(document.getElementById("num2").value);
+  var op = document.getElementById("op").value;
+  var r;
+
+  if(op == "+")
+    r = n1 + n2;
+  else if(op == "-")
+    r = n1 - n2;
+  else if(op == "*")
+    r = n1 * n2;
+  else if(op == "/")
+    r = n1 / n2;
+
+  document.getElementById("res").innerHTML = "Result: " + r;
+}
+</script>
+
+</body>
+</html> 
